@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.top-bar {
+  background: #0b5c44;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar .company {
+  color: white;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.top-bar input {
+  width: 100%;
+  padding: 6px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr 300px;
+  gap: 15px;
+  padding: 15px;
+}
+
+.left, .center, .right {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.progress {
+  width: 57%;
+  height: 100%;
+  background: #2ecc71;
+}
+
+.calendar {
+  margin-top: 10px;
+}
+
+.week span,
+.days span {
+  display: inline-block;
+  width: 32px;
+  text-align: center;
+  margin: 2px;
+}
+
+.present {
+  background: #2ecc71;
+  color: white;
+  border-radius: 50%;
+}
+
+.legend {
+  margin-top: 10px;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.present-dot { background: #2ecc71; }
+.absent-dot { background: red; }
